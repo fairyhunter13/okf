@@ -1,6 +1,6 @@
 ---
 type: Constraint
-resource: rules/doc_rules.go
+resource: ../../rules/doc_rules.go
 title: yaml.v3 decodes a timestamp before a rule can read it, so the frontmatter text is the only witness to how it was spelled
 description: "An unquoted timestamp decodes to time.Time and a quoted one to a string. 2026-12-31 and 2026-12-31T00:00:00Z decode to the same instant — so a rule about spelling has to read Doc.FMText. One that read only FM was wrong twice."
 tags: [okf, yaml, timestamps, rules]

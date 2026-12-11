@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: rules/rules.go, okf_test.go
+resource: ../../rules/rules.go
 title: Standard() is this fleet's house style, and only CheckBundle answers §11
 description: okf.CheckBundle passes all four of the spec authors' bundles, and rules.Standard() reds all four. That is correct for the rules that are ours. It was a bug for the type vocabulary, which fired on §4.1's own example values.
 tags: [okf, conformance, rules, spec, fleet]
@@ -11,6 +11,7 @@ sources:
     resource: https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md
     title: Open Knowledge Format v0.2
     author: team:google-cloud-data-analytics
+  - resource: ../../okf_test.go
 ---
 
 # The two tiers are not two strictnesses

@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: verify
+resource: ../../verify
 title: verify stamps only what it just proved, so most concepts earn no stamp
 description: "33 of 295 fleet concepts have something outward to check. Stamping the other 262 would cost the key its meaning. The forgery guard sits in the writer where it can see it is running under an agent."
 tags: [okf, verify, trust, spec]

@@ -1,3 +1,5 @@
+**Archived 2026-12-11.** This checker is for OKF v0.2 and is no longer maintained. Use upstream OKF v0.3 and its validator: https://github.com/open-knowledge-format/open-knowledge-format
+
 # okf
 
 A checker for [OKF v0.2](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)
@@ -227,7 +229,4 @@ means the sweep itself did not run.
 
 ## Knowledge bundle
 
-`knowledge/` is an OKF v0.2 bundle. Read the concepts that touch the task before starting; write
-them back in the same commit as the code. The `okf-knowledge-bundle` skill owns how.
-Gate: `go run ./cmd/okfrules -strict check -Werror ./knowledge` in CI — this repo builds the
-checker, so it runs the version under test rather than a pinned install.
+`knowledge/` is an OKF v0.3 bundle. Read it with the `okf-consume` skill and write it with `okf-generate`. CI gates it with upstream `validate.py --strict`.

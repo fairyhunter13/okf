@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: rules/rules.go
+resource: ../../rules/rules.go
 title: A rule waits in Strict until the fleet measures zero, then promotes to Standard
 description: "Strict is a staging tier with one promotion condition: every bundle in the fleet reports zero. A rule left there is enforced only in the repos that build their own checker, which are the least likely to drift."
 tags: [okf, rules, tiers, fleet]

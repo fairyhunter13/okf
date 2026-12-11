@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: verify/verify.go
+resource: ../../verify/verify.go
 title: Drift is called only when a second fetch agrees with the first
 description: Four fleet sources are issue trackers and directory listings whose HTML differs on every request. So their digests never matched twice and the check reported drift forever. Noise exactly where the check was meant to be worth having.
 tags: [okf, verify, drift, digest]

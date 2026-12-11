@@ -1,6 +1,6 @@
 ---
 type: Constraint
-resource: testdata/google
+resource: ../../testdata/google
 title: Upstream changes the spec without bumping its version, so the vendored sha is the only baseline
 description: "§5 grew an explicit-offset requirement on 2026-08-20 with the version left at 0.2 and no tags in the repo. We found it a day late by cloning — so testdata/google records the commit it was vendored at."
 tags: [okf, spec, upstream, vendoring]

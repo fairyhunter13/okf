@@ -20,10 +20,15 @@ jobs:
         with:
           go-version-file: go.mod
 
+      - name: Fetch the OKF v0.3 validator
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/open-knowledge-format/open-knowledge-format/dfef2d1572aba0f9a1b7d305f6cf02836b62cce1/skills/okf-generate/scripts/validate.py -o "$RUNNER_TEMP/okf-validate.py"
+          python3 -m pip install --quiet pyyaml
+          echo "OKF_VALIDATE=$RUNNER_TEMP/okf-validate.py" >> "$GITHUB_ENV"
+
       - run: go vet ./...
 
       - run: go test ./...
 
-      # The checker under test, not a pinned install: a bundle these rules refuse
-      # must fail this commit, and a tag would gate it with an older reading.
-      - run: go run ./cmd/okfrules -strict check -Werror ./knowledge
+      - name: OKF v0.3 validation
+        run: python3 "$OKF_VALIDATE" knowledge --strict

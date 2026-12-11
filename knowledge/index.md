@@ -1,6 +1,10 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: okf knowledge
+description: Decisions, constraints and runbooks that explain why okf is built the way it is.
 ---
+
+**Archived 2026-12-11.** This checker is for OKF v0.2 and is no longer maintained. Use upstream OKF v0.3 and its validator: https://github.com/open-knowledge-format/open-knowledge-format
 
 # Subdirectories
 

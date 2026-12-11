@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: rules
+resource: ../../rules
 title: okfrules is a package, not a module, because §11 separation needs an import boundary and not a version
 description: A separate module bought spec separation. The price was two pins that never moved apart, and a sweep that could grade only §11. A package buys the same separation, because Go imports packages.
 tags: [okf, modules, spec, sweep]

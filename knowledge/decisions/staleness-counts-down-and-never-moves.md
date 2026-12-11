@@ -1,6 +1,6 @@
 ---
 type: Decision
-resource: verify/verify.go
+resource: ../../verify/verify.go
 title: A passing verify counts down to stale_after and never advances it
 description: "§5.5 makes staleness a plain comparison and §5.2 makes re-verification independent of it. So a green run that moved the date would make the key say nothing until the day it says red."
 tags: [okf, verify, staleness, spec]

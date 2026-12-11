@@ -1,11 +1,13 @@
 ---
 type: Defect
-resource: check.go, rules/doc_rules.go
+resource: ../../check.go
 title: A trailing slash on the bundle root invented missing resources
 description: anyExists reads filepath.Dir(Root) as the repo root. So a root spelled knowledge/ resolved every repo-relative resource against the bundle itself. That gave 12 conformance errors on one real bundle with the slash, and 0 without.
 tags: [okf, paths, rules, gates]
 status: stable
 generated: { by: claude/opus-5, at: 2026-08-21T14:30:00Z }
+sources:
+  - resource: ../../rules/doc_rules.go
 ---
 
 # Symptom
